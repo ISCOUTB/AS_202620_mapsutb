@@ -17,7 +17,7 @@ dependencies:
   http: ^1.6.0
   flutter_map: ^8.3.2
   latlong2: ^0.10.1
-  flutter_svg: ^2.0.10
+  flutter_svg: ^2.5.1
   circular_bottom_navigation: ^2.4.0
   google_fonts: ^6.2.0 
   geolocator: ^14.0.2

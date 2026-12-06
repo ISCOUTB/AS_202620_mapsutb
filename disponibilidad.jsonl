@@ -1682,3 +1682,4 @@
 {"ts": "2026-12-06T00:44:18Z", "url": "https://mapsutb.web.app/", "http_sitio": 200, "ms_sitio": 95, "http_health": 200, "ms_health": 86, "disponible": true}
 {"ts": "2026-12-06T01:22:27Z", "url": "https://mapsutb.web.app/", "http_sitio": 200, "ms_sitio": 50, "http_health": 200, "ms_health": 99, "disponible": true}
 {"ts": "2026-12-06T02:27:05Z", "url": "https://mapsutb.web.app/", "http_sitio": 200, "ms_sitio": 109, "http_health": 200, "ms_health": 121, "disponible": true}
+{"ts": "2026-12-06T03:26:16Z", "url": "https://mapsutb.web.app/", "http_sitio": 200, "ms_sitio": 137, "http_health": 200, "ms_health": 125, "disponible": true}

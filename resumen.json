@@ -1,10 +1,10 @@
 {
   "escenario": "Escenario 6 — Disponibilidad del despliegue web",
   "ventana": "7 días",
-  "actualizado": "2026-12-09T15:26:56Z",
+  "actualizado": "2026-12-09T16:28:48Z",
   "muestras": 169,
   "disponibilidad_pct": 100.0,
-  "latencia_p95_ms": 179,
+  "latencia_p95_ms": 186,
   "meta": {
     "disponibilidad_pct": 99.0,
     "latencia_p95_ms": 1000
